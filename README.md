@@ -6,14 +6,14 @@ As frases, diálogos, histórias e dicas foram escritos do zero: nenhum texto ou
 
 ## Conteúdo
 
-48 unidades em 6 seções, cobrindo as 100 units do livro:
+48 unidades em 6 seções, todas no nível intermediário (B1 a B2), como o livro. Não há unidades de inglês básico: a trilha já começa com vocabulário e estruturas de nível intermediário.
 
-- **Seção 1 · Primeiros passos (A2):** cumprimentos e desculpas, países e idiomas, família, aparência e personalidade, sentimentos e gostos, rotina e tempo, casa, comida e culinária.
-- **Seção 2 · Dia a dia (A2):** compras e dinheiro, roupas e moda, saúde e corpo, cidade x campo, transporte e avisos, trânsito e direções, clima e geografia, animais e mudança climática.
-- **Seção 3 · Estudo e trabalho (B1):** sala de aula e escola, provas e universidade, profissões, carreira, escritório, negócios e finanças, telefone e mensagens, computador e internet.
-- **Seção 4 · Lazer e viagens (B1):** esportes, livros, filmes e música, festas e casamento, reservas, aeroporto, hotel, restaurante e café, passeios e praia, jornais e TV.
-- **Seção 5 · Sociedade e conceitos (B1):** crime, política e guerra, números e medidas, materiais e quantidades, pedidos e sugestões, opiniões, inglês formal e informal, formulários, currículo e redação.
-- **Seção 6 · Construindo frases (B1+):** make/do/take, give/keep/miss, get, go e os sentidos, phrasal verbs, expressões fixas, preposições e conectivos.
+- **Seção 1 · Pessoas e sentimentos (B1):** pedidos de desculpa e situações sociais, família e relacionamentos, amor e casamento, aparência, personalidade, sentimentos, gostos e opiniões.
+- **Seção 2 · Casa e vida diária (B1):** rotina e tarefas, casa e mobília, dinheiro, compras, roupas e moda, comida e culinária, saúde e tempo.
+- **Seção 3 · Cidade, natureza e viagens (B1):** vida na cidade e no campo, transporte e avisos, estradas e acidentes, clima e geografia, animais e mudança climática, reservas e viagens de avião, hotéis e cafés.
+- **Seção 4 · Estudo, trabalho e tecnologia (B1+):** escola, aprendizado e universidade, profissões, carreira, escritório, negócios e finanças, telefone e mensagens, computador e internet.
+- **Seção 5 · Lazer, mídia e sociedade (B1+):** esportes e competições, livros, filmes e música, festivais, passeios e praia, jornais e TV, crime e justiça, política e conflitos, escrita formal e informal.
+- **Seção 6 · Construindo frases (B2):** pedidos educados, colocações e expressões fixas, make/do/give/keep/miss, get e go, phrasal verbs, preposições, conectivos e formação de palavras.
 
 Cada unidade traz 12 frases com dica de uso, 8 palavras-chave, 4 trocas de diálogo, 3 notas de gramática, uma nota "Na vida real" (cultura britânica, diferenças entre inglês britânico e americano) e uma história interativa. São 576 frases e 384 palavras no total.
 
