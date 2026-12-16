@@ -1,9 +1,9 @@
 {
   "title": "Vocab Trail English",
-  "search": "App pessoal de estudo de inglês em trilha, com unidades baseadas no vocabulário e nos temas do livro English Vocabulary in Use (Pre-intermediate e Intermediate). Lições curtas de tradução, escuta, ditado, pares e respostas em diálogo, histórias interativas com uma brasileira recém-chegada a Londres e revisão de erros, com ofensiva, XP e meta diária.",
+  "search": "App pessoal de estudo de inglês intermediário (B1 a B2) em trilha, com unidades baseadas no vocabulário e nos temas do livro English Vocabulary in Use Pre-intermediate and Intermediate. Lições curtas de tradução, escuta, ditado, pares e respostas em diálogo, histórias interativas com uma brasileira morando em Londres e revisão de erros, com ofensiva, XP e meta diária.",
   "langName": "inglês",
   "voice": "en-GB",
-  "storageKey": "vocabtrail_en_v1",
+  "storageKey": "vocabtrail_en_v2",
   "voiceTest": "Hello! Welcome to London.",
   "praise": [
     "Well done!",
@@ -124,32 +124,45 @@
     "B&B",
     "GP",
     "NHS",
-    "TV"
+    "TV",
+    "Catherine's",
+    "Ollie",
+    "Sarah",
+    "Switzerland",
+    "Violet",
+    "Karen",
+    "Jake",
+    "Wales",
+    "Cardiff",
+    "Lisbon",
+    "Devon",
+    "Chelsea",
+    "Arsenal"
   ],
   "sections": [
     [
       0,
-      "Seção 1 · Primeiros passos (A2)"
+      "Seção 1 · Pessoas e sentimentos (B1)"
     ],
     [
       8,
-      "Seção 2 · Dia a dia (A2)"
+      "Seção 2 · Casa e vida diária (B1)"
     ],
     [
       16,
-      "Seção 3 · Estudo e trabalho (B1)"
+      "Seção 3 · Cidade, natureza e viagens (B1)"
     ],
     [
       24,
-      "Seção 4 · Lazer e viagens (B1)"
+      "Seção 4 · Estudo, trabalho e tecnologia (B1+)"
     ],
     [
       32,
-      "Seção 5 · Sociedade e conceitos (B1)"
+      "Seção 5 · Lazer, mídia e sociedade (B1+)"
     ],
     [
       40,
-      "Seção 6 · Construindo frases (B1+)"
+      "Seção 6 · Construindo frases (B2)"
     ]
   ],
   "contentFiles": [
